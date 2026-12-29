@@ -1,0 +1,26 @@
+parano1d-prover-wasm
+Copyright 2026 parano1d-prover-wasm contributors
+
+This product includes software and protocol definitions derived from the
+following upstream projects, licensed under the Apache License, Version 2.0
+(see LICENSE):
+
+1. ignotusnemo/parano1d-sdk
+   Repository: https://github.com/ignotusnemo/parano1d-sdk
+   Pinned commit: 6ecef54dc40a7eed96be1a5481ed744592928b60
+   Crates used: parano1d-authorization, noid_core, noid_poseidon2b, noid_fri,
+   noid_fri_binius, noid_gkr, noid_tx.
+   Upstream copyright headers in crates/authorization/src/{lib,history,
+   native/header,native/tx_tree}.rs state:
+     Copyright (C) 2026 Paranoid Zero.
+   Note: upstream vendor/{noid_core,noid_poseidon2b,noid_fri}/Cargo.toml omit
+   explicit `license` fields; they are distributed under the upstream root
+   Apache-2.0 LICENSE.
+
+2. ignotusnemo/parano1d
+   Repository: https://github.com/ignotusnemo/parano1d
+   Tag / commit: v2.1.0 (848209d5db75137483cb41a94b310ad11463473f)
+   Source ported: noid_node/src/wallet/keystore.rs:75-93 (MasterSecret to
+   SpendSecret derivation using Poseidon2b with domain separator
+   0x6E6F69642D64657269 and address index bounds 0..=99_999). This derivation
+   is NOT part of parano1d-authorization in parano1d-sdk.

@@ -1,0 +1,51 @@
+{
+  "name": "parano1d-prover-wasm",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "sideEffects": false,
+  "description": "Single-threaded simd128 WebAssembly authorization prover and verifier for Parano1d v2.1",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./worker": {
+      "types": "./dist/worker-entry.d.ts",
+      "import": "./dist/worker-entry.js"
+    },
+    "./pkg/parano1d_prover_wasm.js": {
+      "types": "./pkg/parano1d_prover_wasm.d.ts",
+      "import": "./pkg/parano1d_prover_wasm.js"
+    },
+    "./pkg/parano1d_prover_wasm_bg.wasm": "./pkg/parano1d_prover_wasm_bg.wasm"
+  },
+  "files": [
+    "dist",
+    "pkg",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "build:wasm": "node scripts/build.mjs --wasm",
+    "build:ts": "node scripts/build.mjs --ts",
+    "build": "node scripts/build.mjs",
+    "typecheck": "node scripts/build.mjs --typecheck",
+    "test:rust": "cargo +1.96.0 test --release --manifest-path rust/Cargo.toml",
+    "test:unit": "node --test test/unit/*.test.mjs",
+    "test:browser": "node test/browser/worker.test.mjs",
+    "test:live": "node --test test/live/*.test.mjs",
+    "test": "node --test test/unit/*.test.mjs",
+    "prepack": "node scripts/build.mjs --check-dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

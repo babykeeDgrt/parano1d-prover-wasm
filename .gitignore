@@ -1,0 +1,9 @@
+pkg/
+dist/
+rust/target/
+node_modules/
+*.tgz
+.env
+.env.*
+!.env.example
+.DS_Store
