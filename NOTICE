@@ -1,18 +1,23 @@
 parano1d-prover-wasm
-Copyright 2026 parano1d-prover-wasm contributors
+Copyright 2026 MIKE (parano1d-prover-wasm contributors)
+Repository: https://github.com/babykeeDgrt/parano1d-prover-wasm
 
-This product includes software and protocol definitions derived from the
-following upstream projects, licensed under the Apache License, Version 2.0
-(see LICENSE):
+This package is an independent community build for Parano1d and is not
+affiliated with, endorsed by, or sponsored by Paranoid Zero or the official
+Parano1d project.
+
+This product includes software and protocol definitions derived from or
+compiled with the following upstream projects, licensed under the Apache
+License, Version 2.0 (see LICENSE):
 
 1. ignotusnemo/parano1d-sdk
    Repository: https://github.com/ignotusnemo/parano1d-sdk
    Pinned commit: 6ecef54dc40a7eed96be1a5481ed744592928b60
    Crates used: parano1d-authorization, noid_core, noid_poseidon2b, noid_fri,
    noid_fri_binius, noid_gkr, noid_tx.
-   Upstream copyright headers in crates/authorization/src/{lib,history,
-   native/header,native/tx_tree}.rs state:
-     Copyright (C) 2026 Paranoid Zero.
+   Upstream copyright notices in
+   crates/authorization/src/{lib,history,native/header,native/tx_tree}.rs:
+   Copyright (C) 2026 Paranoid Zero.
    Note: upstream vendor/{noid_core,noid_poseidon2b,noid_fri}/Cargo.toml omit
    explicit `license` fields; they are distributed under the upstream root
    Apache-2.0 LICENSE.
