@@ -5,7 +5,26 @@
   "type": "module",
   "sideEffects": false,
   "description": "Single-threaded simd128 WebAssembly authorization prover and verifier for Parano1d v2.1",
+  "keywords": [
+    "parano1d",
+    "noid",
+    "wasm",
+    "webassembly",
+    "zk",
+    "prover",
+    "verifier",
+    "simd128"
+  ],
+  "author": "MIKE",
   "license": "Apache-2.0",
+  "homepage": "https://github.com/babykeeDgrt/parano1d-prover-wasm#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/babykeeDgrt/parano1d-prover-wasm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/babykeeDgrt/parano1d-prover-wasm/issues"
+  },
   "engines": {
     "node": ">=20"
   },
@@ -24,7 +43,8 @@
       "types": "./pkg/parano1d_prover_wasm.d.ts",
       "import": "./pkg/parano1d_prover_wasm.js"
     },
-    "./pkg/parano1d_prover_wasm_bg.wasm": "./pkg/parano1d_prover_wasm_bg.wasm"
+    "./pkg/parano1d_prover_wasm_bg.wasm": "./pkg/parano1d_prover_wasm_bg.wasm",
+    "./package.json": "./package.json"
   },
   "files": [
     "dist",
